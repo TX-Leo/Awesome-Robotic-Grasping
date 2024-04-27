@@ -1,6 +1,5 @@
 # Awesome-Robtoic-Grasping
 
-## 目录
 
 -   [Grasping Method](#Grasping-Method)
     -   [CNN(Convolutional Neural Network)](#CNNConvolutional-Neural-Network)
