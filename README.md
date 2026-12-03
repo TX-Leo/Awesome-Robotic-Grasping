@@ -321,6 +321,7 @@
 -   [awesome-grasping](https://github.com/Po-Jen/awesome-grasping "awesome-grasping")
 -   [Awesome-Implicit-NeRF-Robotics](https://github.com/zubair-irshad/Awesome-Implicit-NeRF-Robotics "Awesome-Implicit-NeRF-Robotics")
 -   [awesome-robotics-libraries](https://github.com/jslee02/awesome-robotics-libraries "awesome-robotics-libraries")
+-   [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai "Awesome Embodied AI")
 
 ### Paper
 
